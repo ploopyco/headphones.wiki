@@ -210,4 +210,4 @@ You will need the following hardware:
 
 - You did it! And we're getting very close to being done! Give yourself a pat on the back and take a breather before continuing.
 
-When you're ready, continue to [[Part 5: Cables and Conclusion]].
+When you're ready, continue to [[Part 5: Amplifier, Cables and Conclusion]].
