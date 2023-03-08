@@ -106,4 +106,4 @@ the sound of success.
 
 ## You're done!
 
-If you want to tune your headphones, head over to [Appendix E: Tuning the EQ Profile].
+If you want to tune your headphones, head over to [[Appendix E: Tuning the EQ Profile]].
