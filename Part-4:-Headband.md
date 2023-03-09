@@ -82,7 +82,7 @@ You will need the following 3D-printed components:
 
 - 2 Headband Cap
 - 2 Headband Plug
-- 2 Headband Plug Tensioner
+- 4 Headband Plug Tensioner
 - 4 Headband Flexbar
 
 You will need the following hardware:
