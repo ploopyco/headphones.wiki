@@ -228,8 +228,8 @@ You will need the following hardware:
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AMWts8BATjnNnSkBflYaLjqyD2I9wiQFz2gVnXjpILSkkhBq4pAS0TJDr1Pb_ARzAFfVRnslNDxLR43hNhs8DB3LS7EoT3cMKZorsDEyoQjldvRGnOGB3SFCnORQFmlxdQHUxbimwmtxRswmhsd0w7YYjs8a=w1434-h955-no?authuser=0)
 
-- **(!)** [Watch this video on how to insert the magnets into the Driver Cap.](https://imgur.com/a/SkTC3ym)
-- The magnets must be inserted into the Driver Cap in a very specific orientation. If you do not follow the video exactly, the Driver will not function at all.
+- **(!)** [**WATCH THIS VIDEO** on how to insert the magnets into the Driver Cap.](https://imgur.com/a/SkTC3ym)
+- The magnets must be inserted into the Driver Cap in a very specific orientation. If you do not follow the video exactly, the Driver will be extremely quiet.
 - Note that the loose magnet is attracted to the red magnet, and is lined up directly on top of it.
 - Don't let the magnet twist around when you insert it into the slot.
 - *The magnets must be inserted in sequential order.*
