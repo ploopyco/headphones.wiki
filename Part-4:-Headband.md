@@ -117,8 +117,9 @@ You will need the following hardware:
 ![enter image description here](https://lh3.googleusercontent.com/pw/AMWts8C-mMyXfG573QlDdouJa7z21S7OeMVLRAF-DQUHUDm7FAIp3oeTZF6H5CRH3kLtwyBT2kFWkutG8TU3nXY5e_WX1I7wLoLRh7B0TeM9JvI1dMtRIqVCgRJyATeMOOw2fEzB9eV8d_hjL8P1uk9XeAoA=w1434-h955-no?authuser=0)
 - **(!)** Kits ship with two different kinds of Headband Flexbars. In the photo, the tweezers are pointing towards a mark in the middle of the Headband Flexbar; notice that the marks on the two Headband Flexbars are different.
 - The two Headband Flexbars are different in that they provide different clamping forces.
-- The Headband Flexbar with a solid circle has a *higher* clamping force. That means that it will feel tighter on your head.
 - The Headband Flexbar with a hollow circle has a *lower* clamping force. That means that it will feel looser on your head.
+- The Headband Flexbar with a hollow square has a *higher* clamping force. That means that it will feel tighter on your head. (NOTE: This Headband Flexbar is not depicted in the photo.)
+- NOTE: If you have an older kit, you may have a Headband Flexbar with a solid circle. This Headband Flexbar has a *higher* clamping force.
 - You can always switch out the clamping force of your Headband at a later time. For now, choose the Headband Flexbar that you think will work best for you.
 
 ## Step 19: Insert a Headband Flexbar into a Headband Cap
