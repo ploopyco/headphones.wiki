@@ -15,9 +15,7 @@ The Ploopy Headphones amplifier board is powered with an RP2040, a chip that is 
 To get started:
 
 - **If you have a Windows machine**:
-  - Go to section 9.2.
-  - Follow the steps until you complete section 9.2.4.
-  - Read, but do not complete, section 9.2.5.
+  - Go to and complete to section 9.2.1
 - **If you have a Mac machine**:
   - Go to section 9.1.
   - Follow the steps until you complete section 9.1.3.
