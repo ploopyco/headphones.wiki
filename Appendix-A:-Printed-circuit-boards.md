@@ -59,4 +59,4 @@ If you've never soldered surface mount components before, or want a refresher on
 
 Congrats, you finished assembling the electronics! Pat yourself on the back.
 
-You'll need to program the microcontroller before it works. Head over to [Appendix C: Firmware programming] to get at it.
+You'll need to program the microcontroller before it works. Head over to [[Appendix C: Firmware programming]] to get at it.
