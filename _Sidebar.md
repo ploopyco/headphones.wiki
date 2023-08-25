@@ -23,11 +23,9 @@
 
 [[Appendix E: Tuning the EQ Profile]]
 
-[[Appendix F: Frequency response testing methodology]]
+[[Appendix F: Frequency response graph interpretation]]
 
 [[Appendix G: Official Ploopy Headphones Fully Assembled Version Instructions, Revision A]]
-
-[[Appendix H: Frequency response graph interpretation ]]
 
 # Legal
 [[GNU Free Documentation License]]
