@@ -6,6 +6,12 @@ That means, finish building the headphones, plug them in, use the stock firmware
 
 Once you've verified that it all works, you're good to go flashing new firmware.
 
+# There's a video build guide available on YouTube!
+
+[Check it out here!](https://www.youtube.com/watch?v=AdndxifS_J4)
+
+[u/d4v3thund3r](https://www.reddit.com/user/d4v3thund3r/) released this wonderful build guide for the Headphones. He goes into a lot of detail, showing a few nifty tricks for putting everything together successfully. It'll give you a great overview of the build process, so go and check it out!
+
 # IMPORTANT: MANY STEPS IN THIS ASSEMBLY PROCESS ARE CRITICAL.
 
 *Read every step completely and carefully before you actually do it.* There are often important notes that accompany each step. Study photos in detail.
